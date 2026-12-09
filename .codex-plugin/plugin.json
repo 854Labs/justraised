@@ -1,6 +1,6 @@
 {
   "name": "justraised",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Primary-source startup funding, SEC Form D quiet raises, 24 buying triggers, Client-VC ICP matching, and VC dry powder.",
   "author": {
     "name": "854 Labs",
@@ -15,7 +15,7 @@
     "sales-intelligence",
     "venture-capital"
   ],
-  "mcpServers": "./.codex-plugin/mcp.json",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "JustRaised",
     "shortDescription": "Startup funding, SEC Form D & buying signals",

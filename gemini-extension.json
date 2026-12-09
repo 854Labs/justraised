@@ -1,6 +1,6 @@
 {
   "name": "justraised",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Query 4,500+ freshly funded startups, 1,310+ SEC Form D quiet raises, 24 live buying triggers, Client-VC ICP matching, and VC dry powder via 12 hosted MCP tools.",
   "mcpServers": {
     "justraised": {

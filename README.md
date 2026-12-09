@@ -7,7 +7,7 @@ This public repository contains plugin manifests and reusable agent skills for *
 ## Authentication & Pricing
 
 - **Zero-Key OAuth 2.1 (Recommended):** PKCE S256 + RFC 9728/8414 discovery + Dynamic Client Registration — sign in with one click, no manual API key copy-paste.
-- **API Key Header (CI / Headless Agents):** Pass `Authorization: Bearer <JUSTRAISED_API_KEY>` or `X-API-Key`.
+- **API Key Header (CI / Headless Agents):** Pass `Authorization: Bearer YOUR_JUSTRAISED_API_KEY` or `X-API-Key`.
 - **Free Tier:** 1,000 API/MCP requests/month (read-only access to funded startups, SEC Form D raises, buying triggers, zero-credit contact search, people dossiers, and VC dry powder). Paid plans start at $79/month for higher quotas and verified work email unlocks. See [justraisedfunding.com/pricing](https://justraisedfunding.com/pricing).
 
 ## Quick Install
@@ -45,7 +45,7 @@ gemini extensions install https://github.com/854Labs/justraised
     "justraised": {
       "url": "https://justraisedfunding.com/mcp",
       "headers": {
-        "Authorization": "Bearer ${JUSTRAISED_API_KEY}"
+        "Authorization": "Bearer YOUR_JUSTRAISED_API_KEY"
       }
     }
   }
