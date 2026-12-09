@@ -1,0 +1,24 @@
+{
+  "name": "justraised",
+  "displayName": "JustRaised",
+  "version": "1.0.0",
+  "description": "Query 4,500+ freshly funded startups, 1,310+ SEC Form D quiet raises, 24 live buying triggers, department contacts, and VC dry powder via JustRaised's hosted MCP server.",
+  "author": {
+    "name": "854 Labs",
+    "email": "jrf@starterbuild.com",
+    "url": "https://justraisedfunding.com/"
+  },
+  "homepage": "https://justraisedfunding.com/developers",
+  "license": "MIT",
+  "keywords": [
+    "startup-funding",
+    "sec-form-d",
+    "buying-signals",
+    "sales-intelligence",
+    "venture-capital",
+    "b2b-prospecting",
+    "icp-matching"
+  ],
+  "repository": "https://github.com/854Labs/justraised",
+  "privacyPolicyUrl": "https://justraisedfunding.com/privacy"
+}

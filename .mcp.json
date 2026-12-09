@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "justraised": {
+      "type": "http",
+      "url": "https://justraisedfunding.com/mcp"
+    }
+  }
+}

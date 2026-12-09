@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "justraised",
+  "version": "1.0.0",
+  "description": "Query 4,500+ freshly funded startups, 1,310+ SEC Form D quiet raises, 24 live buying triggers, Client-VC ICP matching, and VC dry powder via 12 hosted MCP tools.",
+  "author": {
+    "name": "854 Labs",
+    "email": "jrf@starterbuild.com",
+    "url": "https://justraisedfunding.com/"
+  },
+  "homepage": "https://justraisedfunding.com/developers",
+  "repository": "https://github.com/854Labs/justraised",
+  "license": "MIT",
+  "keywords": [
+    "startup-funding",
+    "sec-form-d",
+    "buying-signals",
+    "sales-intelligence",
+    "venture-capital"
+  ]
+}

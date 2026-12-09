@@ -1,0 +1,44 @@
+{
+  "name": "justraised",
+  "version": "1.0.0",
+  "description": "Primary-source startup funding, SEC Form D quiet raises, 24 buying triggers, Client-VC ICP matching, and VC dry powder.",
+  "author": {
+    "name": "854 Labs",
+    "email": "jrf@starterbuild.com",
+    "url": "https://justraisedfunding.com/"
+  },
+  "homepage": "https://justraisedfunding.com/developers",
+  "keywords": [
+    "startup-funding",
+    "sec-form-d",
+    "buying-signals",
+    "sales-intelligence",
+    "venture-capital"
+  ],
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "JustRaised",
+    "shortDescription": "Startup funding, SEC Form D & buying signals",
+    "longDescription": "Connect your AI assistant to JustRaised's primary-source venture intelligence database: 4,500+ freshly funded startups, 1,310+ unannounced SEC EDGAR Form D quiet raises, 24 live buying triggers (ATS hiring surges, first VP hires, executive moves, DNS/DMARC/Lighthouse hygiene gaps, pricing/security diffs, and VC dry powder fund filings), founder dossiers, and Client-VC warm-proof ICP matching across 12 hosted MCP tools. Eleven tools are strictly read-only; verified work email unlocks always require your explicit confirmation before spending credits.",
+    "developerName": "854 Labs",
+    "category": "Business & Operations",
+    "capabilities": [
+      "Search funded startups and SEC Form D quiet raises",
+      "Monitor 24 live buying triggers",
+      "Match ICP with Client-VC warm-proof overlap",
+      "Discover department contacts and VC dry powder"
+    ],
+    "websiteURL": "https://justraisedfunding.com/",
+    "supportURL": "https://justraisedfunding.com/developers",
+    "privacyPolicyURL": "https://justraisedfunding.com/privacy",
+    "termsOfServiceURL": "https://justraisedfunding.com/terms",
+    "defaultPrompt": [
+      "Find Series A US startups that quietly filed an SEC Form D over $3M this month and are actively hiring.",
+      "Match funded startups for a B2B cybersecurity agency whose clients include linear.app and vanta.com.",
+      "Show VC firms that filed fresh SEC Form D dry powder funds in the last 30 days."
+    ],
+    "brandColor": "#09090B",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

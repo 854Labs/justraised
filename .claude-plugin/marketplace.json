@@ -1,0 +1,17 @@
+{
+  "name": "854labs-justraised",
+  "owner": {
+    "name": "854 Labs",
+    "email": "jrf@starterbuild.com"
+  },
+  "metadata": {
+    "description": "Official JustRaised plugin marketplace by 854 Labs for startup funding, SEC Form D quiet raises, buying triggers, and VC dry powder."
+  },
+  "plugins": [
+    {
+      "name": "justraised",
+      "source": "./",
+      "description": "Query 4,500+ freshly funded startups, 1,310+ SEC Form D quiet raises, 24 primary-source buying triggers, Client-VC ICP matching, and VC dry powder via 12 hosted MCP tools."
+    }
+  ]
+}
