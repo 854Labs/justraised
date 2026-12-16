@@ -1,5 +1,7 @@
 # JustRaised MCP Plugin & Agent Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-854labs-justraised-0bf1fd03/badge.svg)](https://www.tensorblock.co/mcp/servers/github-854labs-justraised-0bf1fd03)
+
 **JustRaised** provides a hosted Streamable HTTP Model Context Protocol (MCP) server (`https://justraisedfunding.com/mcp`) connecting AI coding assistants and agents directly to 4,500+ freshly funded startups, 1,310+ unannounced SEC EDGAR Form D quiet raises, 24 live primary-source buying triggers, Client-VC warm-proof ICP matching, and VC dry powder filings across **12 MCP tools**, **4 prompts**, and **2 resources**.
 
 This public repository contains plugin manifests and reusable agent skills for **Claude Code**, **Claude**, **Cursor**, **OpenAI Codex**, **Gemini CLI**, **Kiro**, **Kilo Code**, and **Grok Build**. The hosted JustRaised backend and database remain proprietary at [justraisedfunding.com](https://justraisedfunding.com).
